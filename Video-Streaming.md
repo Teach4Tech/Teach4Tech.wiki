@@ -61,3 +61,5 @@ http.createServer(function (req, res) {
   }
 }).listen(8888);
 ```
+
+More deeply about Node.js and partial content [here](http://www.codeproject.com/Articles/813480/HTTP-Partial-Content-In-Node-js)
