@@ -63,3 +63,9 @@ http.createServer(function (req, res) {
 ```
 
 More deeply about Node.js and partial content [here](http://www.codeproject.com/Articles/813480/HTTP-Partial-Content-In-Node-js)
+
+But looks like fs.createReadStream doesn't support files bigger then 1.7 Gig, f*ck :(
+
+So maybe 1.7 Gig is enough not sure, but there is another way :
+[Here](https://github.com/mifi/hls-vod) some Http Live Streaming solution HLS need to try it as well.
+Basically it spawning child process with video codecs like (ffmpg, vlc, or smth like these) and pipe their output to client.
